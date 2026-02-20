@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+/* Smooth theme transition */
+* {
+    transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+.dark ::-webkit-scrollbar-track {
+    background: #0B0F19;
+}
+
+.dark ::-webkit-scrollbar-thumb {
+    background: #374151;
+    border-radius: 3px;
+}
+
+.light ::-webkit-scrollbar-track {
+    background: #f3f4f6;
+}
+
+.light ::-webkit-scrollbar-thumb {
+    background: #d1d5db;
+    border-radius: 3px;
+}
